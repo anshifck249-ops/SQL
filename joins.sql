@@ -24,25 +24,25 @@ INSERT INTO courses VALUES
 (103, 1, 'Science'),
 (104, 3, 'History');
 
--- 1. INNER JOIN
+--INNER JOIN
 SELECT students.name, courses.course_name
 FROM students
 INNER JOIN courses
 ON students.student_id = courses.student_id;
 
--- 2. LEFT JOIN
+-- LEFT JOIN
 SELECT students.name, courses.course_name
 FROM students
 LEFT JOIN courses
 ON students.student_id = courses.student_id;
 
--- 3. RIGHT JOIN
+-- RIGHT JOIN
 SELECT students.name, courses.course_name
 FROM students
 RIGHT JOIN courses
 ON students.student_id = courses.student_id;
 
--- 4. JOIN + GROUP BY + HAVING
+
 SELECT students.name, COUNT(courses.course_id) AS total_courses
 FROM students
 INNER JOIN courses
